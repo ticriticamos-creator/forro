@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="shortcut icon" href="https://yt3.googleusercontent.com/jZramqk8C9y8XBCPRg1EHlngvh8RY5--RJNPBnzmyJ6s3SPuFB9xM1d8m68HrgVj80f5bc_oxQ=s900-c-k-c0x00ffffff-no-rj" type="image/x-icon">
+<title>Forró — Zine Cultural</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Special+Elite&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --laranja:#d4652a;--laranja-claro:#f0a05a;--vermelho:#c0392b;--vermelho-claro:#e87461;
+  --amarelo:#e6b730;--amarelo-claro:#f5e0a0;--roxo:#6c3483;--roxo-claro:#a77dc2;
+  --verde:#2e7d32;--creme:#fdf6ec;--papel:#f5ead6;--preto:#1a1a18;--cinza:#6b635a;
+  --marrom:#5d4037;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--marrom);color:var(--preto);font-family:'Lora',Georgia,serif;line-height:1.6;overflow-x:hidden}
+
+/* ── PAGE ── */
+.zp{position:relative;max-width:750px;margin:2rem auto;padding:3rem 2.5rem;background:var(--papel);box-shadow:4px 4px 0 var(--laranja),8px 8px 0 rgba(0,0,0,.15);border:2px solid var(--preto);overflow:hidden}
+.zp::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,transparent,transparent 28px,rgba(0,0,0,.03) 28px,rgba(0,0,0,.03) 29px),repeating-linear-gradient(90deg,transparent,transparent 28px,rgba(0,0,0,.02) 28px,rgba(0,0,0,.02) 29px);pointer-events:none;z-index:0}
+.zp>*{position:relative;z-index:1}
+.zp::after{content:'';position:absolute;bottom:-6px;left:-2px;right:-2px;height:12px;background:var(--papel);clip-path:polygon(0% 50%,2% 0%,5% 60%,8% 10%,11% 55%,14% 5%,17% 65%,20% 15%,24% 50%,27% 0%,30% 60%,33% 8%,36% 55%,40% 12%,43% 58%,46% 5%,50% 62%,53% 10%,56% 50%,60% 0%,63% 55%,66% 8%,70% 60%,73% 5%,76% 55%,80% 12%,83% 58%,86% 5%,90% 62%,93% 10%,96% 55%,100% 0%,100% 100%,0% 100%);z-index:2}
+.pn{position:absolute;bottom:1.2rem;right:1.5rem;font-family:'Special Elite',monospace;font-size:.85rem;color:var(--cinza);opacity:.7}
+
+/* ── DECO ── */
+.tape{position:absolute;width:80px;height:22px;background:rgba(230,183,48,.5);border:1px solid rgba(0,0,0,.08);z-index:3}
+.tape-tl{top:10px;left:-10px;transform:rotate(-35deg)}
+.tape-tr{top:14px;right:-8px;transform:rotate(28deg)}
+.tape-bl{bottom:14px;left:-6px;transform:rotate(25deg)}
+.stamp{position:absolute;font-family:'Special Elite',monospace;font-size:.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--vermelho);border:2px solid var(--vermelho);padding:.2rem .6rem;opacity:.4;transform:rotate(12deg);z-index:1}
+.doodle{position:absolute;opacity:.18;pointer-events:none;font-size:1.2rem;z-index:1}
+.bandeirinha{position:absolute;pointer-events:none;z-index:1;opacity:.25}
+
+/* ── TAGS/TITLES ── */
+.stag{display:inline-block;font-family:'Special Elite',monospace;font-size:.65rem;letter-spacing:3px;text-transform:uppercase;background:var(--preto);color:var(--creme);padding:.25rem .8rem;margin-bottom:.8rem;transform:rotate(-1deg)}
+.stitle{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(1.5rem,4.5vw,2.2rem);color:var(--laranja);margin-bottom:.3rem;line-height:1.15}
+.acc{color:var(--vermelho)}
+.ssub{font-family:'Caveat',cursive;font-size:1.15rem;color:var(--roxo);margin-bottom:1.5rem;transform:rotate(-.5deg)}
+.zt{font-family:'Lora',serif;font-size:.92rem;color:var(--preto);line-height:1.75;margin-bottom:1rem}
+.zt strong{color:var(--laranja);font-weight:600}
+.drop-cap::first-letter{font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;float:left;line-height:.85;margin-right:.4rem;color:var(--vermelho)}
+
+/* ═══ COVER ═══ */
+.cover{background:
+  radial-gradient(ellipse at 30% 70%,rgba(212,101,42,.15) 0%,transparent 50%),
+  radial-gradient(ellipse at 80% 20%,rgba(230,183,48,.12) 0%,transparent 50%),
+  radial-gradient(ellipse at 50% 50%,rgba(108,52,131,.08) 0%,transparent 60%),
+  var(--papel);
+  text-align:center;padding:3rem 2rem 2.5rem;border:3px solid var(--preto);
+  box-shadow:6px 6px 0 var(--vermelho),12px 12px 0 rgba(0,0,0,.12)}
+.cover-badge{display:inline-block;font-family:'Special Elite',monospace;font-size:.7rem;letter-spacing:4px;text-transform:uppercase;color:var(--creme);background:var(--laranja);padding:.35rem 1.2rem;transform:rotate(-2deg);margin-bottom:1rem;border:1px dashed var(--amarelo-claro)}
+.cover h1{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(3rem,8vw,5rem);line-height:1;color:var(--preto);margin-bottom:.2rem;text-shadow:3px 3px 0 var(--amarelo-claro)}
+.cover h1 em{display:block;font-family:'Caveat',cursive;font-weight:700;font-size:.3em;color:var(--vermelho);transform:rotate(-1.5deg);text-shadow:none;margin-top:.3rem}
+.cover-div{width:60%;max-width:220px;height:3px;margin:1rem auto;background:repeating-linear-gradient(90deg,var(--laranja) 0 8px,transparent 8px 14px)}
+
+/* Index */
+.cover-index{text-align:left;max-width:320px;margin:1.5rem auto;background:var(--creme);border:2px solid var(--preto);padding:1.2rem 1.5rem;box-shadow:3px 3px 0 var(--laranja);transform:rotate(.5deg)}
+.cover-index h3{font-family:'Playfair Display',serif;font-size:1rem;color:var(--laranja);margin-bottom:.5rem;text-align:center}
+.cover-index ol{list-style:none;counter-reset:idx}
+.cover-index li{counter-increment:idx;font-family:'Special Elite',monospace;font-size:.78rem;color:var(--cinza);padding:.2rem 0;border-bottom:1px dotted var(--amarelo-claro)}
+.cover-index li::before{content:counter(idx) ". ";font-family:'Playfair Display',serif;font-weight:900;color:var(--vermelho);margin-right:.3rem}
+
+.cover-illust{display:flex;justify-content:center;gap:1.5rem;margin-top:1.5rem;flex-wrap:wrap}
+
+/* ═══ TIMELINE ═══ */
+.timeline{position:relative;padding-left:2.2rem;margin-top:1.2rem}
+.timeline::before{content:'';position:absolute;left:.55rem;top:0;bottom:0;width:3px;background:repeating-linear-gradient(180deg,var(--laranja) 0 8px,transparent 8px 12px)}
+.tl-item{position:relative;margin-bottom:1.3rem;padding-left:1rem}
+.tl-item::before{content:'';position:absolute;left:-1.85rem;top:.35rem;width:14px;height:14px;border-radius:50%;background:var(--vermelho);border:3px solid var(--papel);z-index:1}
+.tl-item:nth-child(even)::before{background:var(--laranja)}
+.tl-date{font-family:'Playfair Display',serif;font-weight:700;font-size:.92rem;color:var(--laranja);margin-bottom:.15rem}
+.tl-text{font-family:'Lora',serif;font-size:.8rem;color:var(--cinza);line-height:1.55}
+
+/* ═══ PLAYLIST ═══ */
+.pl-frame{background:var(--creme);border:3px solid var(--preto);padding:1.5rem;text-align:center;margin:1.5rem 0;box-shadow:4px 4px 0 var(--vermelho);position:relative}
+.pl-frame h3{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--laranja);margin-bottom:.5rem}
+.pl-frame p{font-family:'Special Elite',monospace;font-size:.8rem;color:var(--cinza);margin-bottom:1rem}
+.pl-btn{display:inline-block;font-family:'Special Elite',monospace;font-size:1rem;text-decoration:none;padding:.7rem 2rem;background:#1db954;color:#fff;border:2px solid var(--preto);box-shadow:3px 3px 0 var(--preto);transition:all .15s;letter-spacing:1px}
+.pl-btn:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--preto)}
+.pl-deco{display:flex;justify-content:center;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem;font-size:1.5rem;opacity:.5}
+
+/* ═══ INSTRUMENTS ═══ */
+.instr-cards{display:flex;flex-direction:column;gap:1.5rem;margin-top:1rem}
+.icard{display:flex;gap:1.2rem;align-items:center;background:var(--creme);border:2px solid var(--preto);padding:1.2rem;box-shadow:3px 3px 0 var(--laranja)}
+.icard:nth-child(odd){transform:rotate(-.4deg)}
+.icard:nth-child(even){transform:rotate(.3deg)}
+.icard svg{flex-shrink:0}
+.icard-name{font-family:'Playfair Display',serif;font-weight:700;font-size:1.1rem;color:var(--laranja);margin-bottom:.2rem}
+.icard-desc{font-family:'Special Elite',monospace;font-size:.76rem;color:var(--cinza);line-height:1.5}
+
+/* ═══ ARTISTS ═══ */
+.ag{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.1rem;margin-top:1rem}
+.ar{display:flex;gap:.8rem;align-items:flex-start;background:var(--creme);border:2px solid var(--preto);padding:.9rem;box-shadow:2px 2px 0 var(--laranja)}
+.ar svg{flex-shrink:0}
+.ar-name{font-family:'Playfair Display',serif;font-weight:700;font-size:.92rem;color:var(--preto);margin-bottom:.1rem}
+.ar-tag{font-family:'Special Elite',monospace;font-size:.6rem;color:var(--vermelho);letter-spacing:1px;margin-bottom:.25rem;display:block}
+.ar-bio{font-family:'Lora',serif;font-size:.76rem;color:var(--cinza);line-height:1.5;margin-bottom:.2rem}
+.ar-cls{font-family:'Special Elite',monospace;font-size:.68rem;color:var(--laranja)}
+
+/* ═══ STYLES ═══ */
+.sc{background:var(--creme);border:2px solid var(--preto);padding:1.1rem;margin-bottom:1.1rem;box-shadow:3px 3px 0 rgba(0,0,0,.1)}
+.sc:nth-child(odd){transform:rotate(-.3deg)}
+.sc:nth-child(even){transform:rotate(.25deg)}
+.sc-head{display:flex;align-items:center;gap:.8rem;margin-bottom:.4rem}
+.sc-icon{flex-shrink:0;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;border:2px solid var(--preto)}
+.sc-name{font-family:'Playfair Display',serif;font-weight:700;font-size:1rem;color:var(--laranja)}
+.sc-text{font-family:'Lora',serif;font-size:.82rem;color:var(--cinza);line-height:1.55}
+
+/* ═══ BACK COVER ═══ */
+.backcover{text-align:center;background:
+  radial-gradient(ellipse at 50% 30%,rgba(212,101,42,.08) 0%,transparent 60%),
+  var(--papel);
+  border:3px solid var(--preto);box-shadow:6px 6px 0 var(--laranja),12px 12px 0 rgba(0,0,0,.1);
+  position:relative;min-height:650px;padding:3rem 2.5rem 2rem}
+.bc-title{font-family:'Playfair Display',serif;font-weight:900;font-size:clamp(2.5rem,7vw,4rem);color:var(--laranja);text-shadow:3px 3px 0 var(--amarelo-claro);margin-bottom:1.5rem}
+.bc-frase{position:absolute;font-family:'Caveat',cursive;font-size:clamp(.85rem,2.2vw,1.05rem);color:var(--cinza);opacity:.6;z-index:1;max-width:200px;line-height:1.3}
+.bc-emoji{position:absolute;pointer-events:none;z-index:1}
+.bc-names{display:grid;grid-template-columns:1fr 1fr;gap:.25rem 2.5rem;max-width:440px;margin:2rem auto;text-align:left}
+.bc-name{font-family:'Caveat',cursive;font-size:1.1rem;color:var(--preto);padding:.2rem .5rem;border-bottom:1px dotted var(--amarelo-claro)}
+.bc-footer{border-top:2px solid var(--preto);padding-top:1rem;margin-top:2rem;font-family:'Special Elite',monospace;font-size:.8rem;color:var(--cinza);line-height:2;letter-spacing:.5px}
+
+/* ═══ RESPONSIVE ═══ */
+@media(max-width:600px){
+  .zp{margin:1rem .5rem;padding:2rem 1.2rem}
+  .cover{padding:2rem 1rem}
+  .ag{grid-template-columns:1fr}
+  .ar{flex-direction:column;align-items:center;text-align:center}
+  .icard{flex-direction:column;text-align:center}
+  .sc:nth-child(odd),.sc:nth-child(even),.icard:nth-child(odd),.icard:nth-child(even){transform:none}
+  .bc-names{gap:.2rem 1.5rem}
+  .bc-frase{font-size:.75rem!important;max-width:140px}
+  .bc-emoji{font-size:1rem!important}
+}
+
+/* ═══ PRINT ═══ */
+@media print{
+  body{background:#fff}
+  .zp{box-shadow:none;border:1px solid #ccc;margin:0 auto 1rem;page-break-inside:avoid;break-inside:avoid}
+  .zp::after{display:none}
+  .cover,.backcover{box-shadow:none}
+  .tape{display:none}
+  .icard,.sc,.ar{break-inside:avoid}
+  .ag{grid-template-columns:1fr}
+}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.zp{animation:fadeUp .5s ease-out both}
+.zp:nth-child(2){animation-delay:.05s}
+.zp:nth-child(3){animation-delay:.1s}
+.zp:nth-child(4){animation-delay:.15s}
+.zp:nth-child(5){animation-delay:.2s}
+.zp:nth-child(6){animation-delay:.25s}
+.zp:nth-child(7){animation-delay:.3s}
+.zp:nth-child(8){animation-delay:.35s}
+</style>
+</head>
+<body>
+
+<!-- ══════════ PÁG 1 — CAPA ══════════ -->
+<section class="zp cover">
+  <div class="tape tape-tl"></div><div class="tape tape-tr"></div>
+  <span class="stamp" style="top:2rem;right:1.5rem;">Arrasta-pé!</span>
+
+  <!-- Bandeirinhas SVG -->
+  <svg class="bandeirinha" style="top:0;left:0;width:100%;height:30px;" viewBox="0 0 750 30" preserveAspectRatio="none"><path d="M0 5 L25 5 L20 28 L30 28 L25 5 L50 5 L45 28 L55 28 L50 5 L75 5 L70 28 L80 28 L75 5 L100 5 L95 28 L105 28 L100 5 L125 5 L120 28 L130 28 L125 5 L150 5 L145 28 L155 28 L150 5 L175 5 L170 28 L180 28 L175 5 L200 5 L195 28 L205 28 L200 5 L225 5 L220 28 L230 28 L225 5 L250 5 L245 28 L255 28 L250 5 L275 5 L270 28 L280 28 L275 5 L300 5 L295 28 L305 28 L300 5 L325 5 L320 28 L330 28 L325 5 L350 5 L345 28 L355 28 L350 5 L375 5 L370 28 L380 28 L375 5 L400 5 L395 28 L405 28 L400 5 L425 5 L420 28 L430 28 L425 5 L450 5 L445 28 L455 28 L450 5 L475 5 L470 28 L480 28 L475 5 L500 5 L495 28 L505 28 L500 5 L525 5 L520 28 L530 28 L525 5 L550 5 L545 28 L555 28 L550 5 L575 5 L570 28 L580 28 L575 5 L600 5 L595 28 L605 28 L600 5 L625 5 L620 28 L630 28 L625 5 L650 5 L645 28 L655 28 L650 5 L675 5 L670 28 L680 28 L675 5 L700 5 L695 28 L705 28 L700 5 L725 5 L720 28 L730 28 L725 5 L750 5" fill="none" stroke="#e6b730" stroke-width="2"/><path d="M25 5 L20 28 L30 28Z" fill="#c0392b"/><path d="M75 5 L70 28 L80 28Z" fill="#e6b730"/><path d="M125 5 L120 28 L130 28Z" fill="#2e7d32"/><path d="M175 5 L170 28 L180 28Z" fill="#6c3483"/><path d="M225 5 L220 28 L230 28Z" fill="#d4652a"/><path d="M275 5 L270 28 L280 28Z" fill="#c0392b"/><path d="M325 5 L320 28 L330 28Z" fill="#e6b730"/><path d="M375 5 L370 28 L380 28Z" fill="#2e7d32"/><path d="M425 5 L420 28 L430 28Z" fill="#6c3483"/><path d="M475 5 L470 28 L480 28Z" fill="#d4652a"/><path d="M525 5 L520 28 L530 28Z" fill="#c0392b"/><path d="M575 5 L570 28 L580 28Z" fill="#e6b730"/><path d="M625 5 L620 28 L630 28Z" fill="#2e7d32"/><path d="M675 5 L670 28 L680 28Z" fill="#6c3483"/><path d="M725 5 L720 28 L730 28Z" fill="#d4652a"/></svg>
+
+  <div class="cover-badge">✦ Zine Cultural ✦</div>
+  <h1><img src="https://yt3.googleusercontent.com/jZramqk8C9y8XBCPRg1EHlngvh8RY5--RJNPBnzmyJ6s3SPuFB9xM1d8m68HrgVj80f5bc_oxQ=s900-c-k-c0x00ffffff-no-rj" width="250px"><em>O som que faz o Nordeste dançar</em></h1>
+  <div class="cover-div"></div>
+
+  <!-- Ilustrações da capa -->
+  <div class="cover-illust">
+    <svg width="80" height="80" viewBox="0 0 80 80"><rect x="10" y="10" width="60" height="55" rx="8" fill="none" stroke="#d4652a" stroke-width="2.5"/><rect x="15" y="15" width="50" height="45" rx="5" fill="#f0a05a" opacity=".15"/><line x1="20" y1="20" x2="20" y2="55" stroke="#c0392b" stroke-width="1.5"/><line x1="28" y1="15" x2="28" y2="60" stroke="#c0392b" stroke-width="1"/><line x1="36" y1="18" x2="36" y2="58" stroke="#c0392b" stroke-width="1.5"/><line x1="44" y1="15" x2="44" y2="60" stroke="#c0392b" stroke-width="1"/><line x1="52" y1="20" x2="52" y2="55" stroke="#c0392b" stroke-width="1.5"/><line x1="60" y1="18" x2="60" y2="58" stroke="#c0392b" stroke-width="1"/><circle cx="15" cy="37" r="5" fill="#e6b730" opacity=".4"/><circle cx="65" cy="37" r="5" fill="#e6b730" opacity=".4"/><text x="40" y="78" font-size="7" fill="#6b635a" text-anchor="middle" font-family="Special Elite">Sanfona</text></svg>
+    <svg width="65" height="80" viewBox="0 0 65 80"><ellipse cx="32" cy="45" rx="22" ry="25" fill="none" stroke="#c0392b" stroke-width="2.5"/><ellipse cx="32" cy="45" rx="14" ry="16" fill="#c0392b" opacity=".1"/><line x1="32" y1="20" x2="32" y2="12" stroke="#6b635a" stroke-width="2.5"/><circle cx="32" cy="10" r="4" fill="#e6b730"/><line x1="10" y1="45" x2="5" y2="50" stroke="#6b635a" stroke-width="2.5" stroke-linecap="round"/><text x="32" y="78" font-size="7" fill="#6b635a" text-anchor="middle" font-family="Special Elite">Zabumba</text></svg>
+    <svg width="50" height="80" viewBox="0 0 50 80"><polygon points="25,5 8,65 42,65" fill="none" stroke="#e6b730" stroke-width="2.5"/><line x1="8" y1="65" x2="42" y2="65" stroke="#e6b730" stroke-width="2.5"/><circle cx="25" cy="50" r="2" fill="#d4652a"/><circle cx="20" cy="40" r="2" fill="#d4652a"/><circle cx="30" cy="40" r="2" fill="#d4652a"/><line x1="42" y1="40" x2="50" y2="35" stroke="#6b635a" stroke-width="2" stroke-linecap="round"/><text x="25" y="78" font-size="7" fill="#6b635a" text-anchor="middle" font-family="Special Elite">Triângulo</text></svg>
+  </div>
+
+  <!-- Índice -->
+  <div class="cover-index">
+    <h3>📋 Índice</h3>
+    <ol>
+      <li>O que é o Forró</li>
+      <li>Linha do Tempo</li>
+      <li>Playlist</li>
+      <li>Instrumentos</li>
+      <li>Artistas</li>
+      <li>Outros Tipos</li>
+    </ol>
+  </div>
+
+  <span class="doodle" style="top:35%;left:3%;">🌵</span>
+  <span class="doodle" style="bottom:12%;right:4%;">🎪</span>
+  <span class="doodle" style="top:20%;right:5%;font-size:1.5rem;">🔥</span>
+  <span class="doodle" style="bottom:25%;left:5%;">🌽</span>
+  <span class="doodle" style="top:50%;right:2%;">⭐</span>
+</section>
+
+
+<!-- ══════════ PÁG 2 — O QUE É O FORRÓ ══════════ -->
+<section class="zp">
+  <div class="tape tape-tr"></div>
+  <span class="stag">Página 01</span>
+  <h2 class="stitle">O Som do <span class="acc">Nordeste</span></h2>
+  <p class="ssub">Onde a sanfona encontra a alma do sertão 🌵</p>
+
+  <p class="zt drop-cap">O forró nasceu no Nordeste brasileiro, da mistura de ritmos europeus, indígenas e africanos. No início do século XX, virou a música das festas e danças do sertão. Luiz Gonzaga, o Rei do Baião, popularizou o gênero nos anos 1940 e 1950 com sanfona, zabumba e triângulo, cantando a vida, a seca e a alegria do povo nordestino.</p>
+
+  <p class="zt">Hoje, o forró tem vários estilos — <strong>pé de serra</strong>, <strong>universitário</strong>, <strong>eletrônico</strong> — e segue vivo nas festas juninas e nos corações de milhões de brasileiros.</p>
+
+  <span class="pn">01</span>
+  <span class="doodle" style="bottom:8%;left:3%;">🌻</span>
+  <span class="doodle" style="bottom:10%;right:5%;">🪗</span>
+</section>
+
+
+<!-- ══════════ PÁG 3 — LINHA DO TEMPO ══════════ -->
+<section class="zp">
+  <div class="tape tape-tl"></div>
+  <span class="stag">Página 02</span>
+  <h2 class="stitle">Linha do <span class="acc">Tempo</span></h2>
+  <p class="ssub">A história do forró em datas 📜</p>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-date">Final do Séc. XIX / Início do XX</div>
+      <div class="tl-text">Mistura de ritmos europeus, indígenas e africanos no Nordeste. Surge o baião, o xote e o arrasta-pé.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-date">Década de 1940</div>
+      <div class="tl-text">Luiz Gonzaga grava suas primeiras músicas e apresenta a sanfona, a zabumba e o triângulo como base do forró.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-date">Década de 1950</div>
+      <div class="tl-text">O forró se espalha pelo Brasil com o rádio. Gonzagão vira o Rei do Baião.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-date">Décadas de 1970 / 1980</div>
+      <div class="tl-text">Novos nomes como Dominguinhos e Alceu Valença renovam o gênero.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-date">Anos 1990 / 2000</div>
+      <div class="tl-text">Surge o forró universitário e eletrônico, com bandas modernas e dança mais próxima.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-date">Atualidade</div>
+      <div class="tl-text">O forró pé de serra resiste e as festas juninas mantêm a tradição viva por todo o Brasil.</div>
+    </div>
+  </div>
+  <span class="pn">02</span>
+</section>
+
+
+<!-- ══════════ PÁG 4 — PLAYLIST ══════════ -->
+<section class="zp">
+  <div class="tape tape-tr"></div>
+  <span class="stamp" style="bottom:3rem;left:1.2rem;transform:rotate(-8deg);">Pé de Serra</span>
+  <span class="stag">Página 03</span>
+  <h2 class="stitle">Playlist de <span class="acc">Forró</span></h2>
+  <p class="ssub">Aperte o play e bora dançar! 🎧</p>
+
+  <div class="pl-frame">
+    <svg width="50" height="50" viewBox="0 0 50 50" style="margin-bottom:.5rem"><circle cx="25" cy="25" r="23" fill="#1db954" stroke="#1a1a18" stroke-width="2"/><polygon points="20,14 38,25 20,36" fill="#fff"/></svg>
+    <h3>🪗 Playlist no Spotify 🪗</h3>
+    <p>Os maiores clássicos do forró reunidos numa playlist especial. É só clicar e arrastar o pé!</p>
+    <a class="pl-btn" href="https://open.spotify.com/playlist/6lB3UNOwGbMX3dba2DSfs0?si=ikGKnp4GSQuJDKTG3Vtmmw&pi=8dq1_fBvQc6VO" target="_blank" rel="noopener">♫ &nbsp; ABRIR PLAYLIST NO SPOTIFY &nbsp; ♫</a>
+    <div class="pl-deco">
+      <span>🪗</span><span>🔥</span><span>💃</span><span>🌵</span><span>🎶</span><span>🌽</span><span>🎪</span><span>⭐</span>
+    </div>
+  </div>
+
+  <!-- Decorative drawings -->
+  <div style="display:flex;justify-content:center;gap:2rem;margin-top:1rem;opacity:.4">
+    <svg width="60" height="60" viewBox="0 0 60 60"><polygon points="30,5 12,55 48,55" fill="none" stroke="#e6b730" stroke-width="2"/><circle cx="30" cy="40" r="2" fill="#d4652a"/></svg>
+    <svg width="60" height="60" viewBox="0 0 60 60"><ellipse cx="30" cy="30" rx="22" ry="22" fill="none" stroke="#c0392b" stroke-width="2"/><circle cx="30" cy="30" r="8" fill="#c0392b" opacity=".15"/></svg>
+    <svg width="60" height="60" viewBox="0 0 60 60"><rect x="12" y="10" width="36" height="40" rx="6" fill="none" stroke="#d4652a" stroke-width="2"/><line x1="18" y1="15" x2="18" y2="45" stroke="#c0392b" stroke-width="1"/><line x1="24" y1="12" x2="24" y2="48" stroke="#c0392b" stroke-width="1"/><line x1="30" y1="15" x2="30" y2="45" stroke="#c0392b" stroke-width="1"/><line x1="36" y1="12" x2="36" y2="48" stroke="#c0392b" stroke-width="1"/><line x1="42" y1="15" x2="42" y2="45" stroke="#c0392b" stroke-width="1"/></svg>
+  </div>
+
+  <span class="pn">03</span>
+  <span class="doodle" style="top:5%;right:3%;font-size:1.8rem;">🎧</span>
+</section>
+
+
+<!-- ══════════ PÁG 5 — INSTRUMENTOS ══════════ -->
+<section class="zp">
+  <div class="tape tape-bl"></div>
+  <span class="stag">Página 04</span>
+  <h2 class="stitle">Principais <span class="acc">Instrumentos</span></h2>
+  <p class="ssub">O trio que faz o forró acontecer 🪗</p>
+
+  <div class="instr-cards">
+
+    <div class="icard">
+      <svg width="100" height="90" viewBox="0 0 100 90"><rect x="10" y="10" width="80" height="65" rx="10" fill="none" stroke="#d4652a" stroke-width="3"/><rect x="16" y="16" width="68" height="53" rx="6" fill="#f0a05a" opacity=".12"/><line x1="25" y1="16" x2="25" y2="69" stroke="#c0392b" stroke-width="1.5"/><line x1="35" y1="12" x2="35" y2="73" stroke="#c0392b" stroke-width="1.2"/><line x1="45" y1="16" x2="45" y2="69" stroke="#c0392b" stroke-width="1.5"/><line x1="55" y1="12" x2="55" y2="73" stroke="#c0392b" stroke-width="1.2"/><line x1="65" y1="16" x2="65" y2="69" stroke="#c0392b" stroke-width="1.5"/><line x1="75" y1="12" x2="75" y2="73" stroke="#c0392b" stroke-width="1.2"/><circle cx="14" cy="42" r="7" fill="#e6b730" opacity=".35"/><circle cx="86" cy="42" r="7" fill="#e6b730" opacity=".35"/><rect x="5" y="30" width="6" height="25" rx="3" fill="none" stroke="#6b635a" stroke-width="1.5"/><rect x="89" y="30" width="6" height="25" rx="3" fill="none" stroke="#6b635a" stroke-width="1.5"/></svg>
+      <div>
+        <h3 class="icard-name">🪗 Sanfona</h3>
+        <p class="icard-desc">A alma do forró. Comanda a melodia e dá o tom alegre ou choroso da música. Nas mãos de Gonzagão, virou símbolo do Nordeste inteiro.</p>
+      </div>
+    </div>
+
+    <div class="icard">
+      <svg width="100" height="90" viewBox="0 0 100 90"><ellipse cx="50" cy="50" rx="30" ry="30" fill="none" stroke="#c0392b" stroke-width="3"/><ellipse cx="50" cy="50" rx="18" ry="18" fill="#c0392b" opacity=".1"/><ellipse cx="50" cy="20" rx="30" ry="8" fill="none" stroke="#c0392b" stroke-width="2"/><line x1="20" y1="25" x2="20" y2="50" stroke="#c0392b" stroke-width="2.5"/><line x1="80" y1="25" x2="80" y2="50" stroke="#c0392b" stroke-width="2.5"/><line x1="75" y1="15" x2="90" y2="8" stroke="#6b635a" stroke-width="2.5" stroke-linecap="round"/><circle cx="91" cy="7" r="4" fill="#e6b730" opacity=".6"/><line x1="35" y1="42" x2="65" y2="42" stroke="#e6b730" stroke-width="1.5" opacity=".4"/></svg>
+      <div>
+        <h3 class="icard-name">🥁 Zabumba</h3>
+        <p class="icard-desc">Tambor grande tocado com baqueta. Marca o grave e o contratempo, é o coração da dança. Sem zabumba, o forró perde o chão.</p>
+      </div>
+    </div>
+
+    <div class="icard">
+      <svg width="100" height="90" viewBox="0 0 100 90"><polygon points="50,5 15,75 85,75" fill="none" stroke="#e6b730" stroke-width="3"/><line x1="15" y1="75" x2="85" y2="75" stroke="#e6b730" stroke-width="3"/><circle cx="50" cy="55" r="3" fill="#d4652a"/><circle cx="40" cy="45" r="3" fill="#d4652a"/><circle cx="60" cy="45" r="3" fill="#d4652a"/><circle cx="50" cy="35" r="2.5" fill="#d4652a"/><line x1="85" y1="45" x2="98" y2="38" stroke="#6b635a" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <div>
+        <h3 class="icard-name">🔺 Triângulo</h3>
+        <p class="icard-desc">Pequeno mas essencial. Som agudo e metálico, dá o ritmo e o balanço típico do forró. É ele que faz o pé querer arrastar.</p>
+      </div>
+    </div>
+
+  </div>
+  <span class="pn">04</span>
+  <span class="doodle" style="top:5%;right:3%;">🎵</span>
+</section>
+
+
+<!-- ══════════ PÁG 6 — ARTISTAS ══════════ -->
+<section class="zp">
+  <div class="tape tape-tr"></div>
+  <span class="stag">Página 05</span>
+  <h2 class="stitle">Artistas <span class="acc">Relevantes</span></h2>
+  <p class="ssub">As vozes e mãos que construíram o forró ✺</p>
+
+  <div class="ag">
+    <article class="ar">
+      <svg width="58" height="58" viewBox="0 0 58 58"><circle cx="29" cy="29" r="27" fill="#f0a05a" stroke="#1a1a18" stroke-width="2.5"/><circle cx="29" cy="22" r="9" fill="#fdf6ec"/><path d="M14 48 Q14 36 29 36 Q44 36 44 48" fill="#fdf6ec"/><path d="M18 12 Q20 4 29 6 Q38 4 40 12 Q42 16 38 16 Q34 10 29 10 Q24 10 20 16 Q16 16 18 12Z" fill="#1a1a18"/><ellipse cx="29" cy="10" rx="8" ry="3" fill="#1a1a18"/></svg>
+      <div><h3 class="ar-name">Luiz Gonzaga</h3><span class="ar-tag">O Rei do Baião</span><p class="ar-bio">Popularizou o forró com sanfona, zabumba e triângulo. Cantou a vida do sertão como ninguém.</p><p class="ar-cls">♫ "Asa Branca" · "Baião"</p></div>
+    </article>
+
+    <article class="ar">
+      <svg width="58" height="58" viewBox="0 0 58 58"><circle cx="29" cy="29" r="27" fill="#f5e0a0" stroke="#1a1a18" stroke-width="2.5"/><circle cx="29" cy="22" r="9" fill="#fdf6ec"/><path d="M14 48 Q14 36 29 36 Q44 36 44 48" fill="#fdf6ec"/><path d="M20 16 Q24 8 29 8 Q34 8 38 16" fill="#1a1a18"/><circle cx="24" cy="38" r="6" fill="none" stroke="#c0392b" stroke-width="1.5"/></svg>
+      <div><h3 class="ar-name">Jackson do Pandeiro</h3><span class="ar-tag">O Rei do Ritmo</span><p class="ar-bio">Misturou samba, coco e forró com uma musicalidade única e contagiante.</p><p class="ar-cls">♫ "Chiclete com Banana" · "Sebastiana"</p></div>
+    </article>
+
+    <article class="ar">
+      <svg width="58" height="58" viewBox="0 0 58 58"><circle cx="29" cy="29" r="27" fill="#f0a05a" stroke="#1a1a18" stroke-width="2.5"/><circle cx="29" cy="22" r="9" fill="#fdf6ec"/><path d="M14 48 Q14 36 29 36 Q44 36 44 48" fill="#fdf6ec"/><path d="M21 15 Q25 8 29 8 Q33 8 37 15" fill="#1a1a18"/></svg>
+      <div><h3 class="ar-name">Dominguinhos</h3><span class="ar-tag">Discípulo de Gonzagão</span><p class="ar-bio">Sanfoneiro genial e compositor sensível. Levou o forró a outro patamar de sofisticação.</p><p class="ar-cls">♫ "Eu Só Quero um Xodó" · "De Volta pro Aconchego"</p></div>
+    </article>
+
+    <article class="ar">
+      <svg width="58" height="58" viewBox="0 0 58 58"><circle cx="29" cy="29" r="27" fill="#e87461" stroke="#1a1a18" stroke-width="2.5"/><circle cx="29" cy="22" r="9" fill="#fdf6ec"/><path d="M14 48 Q14 36 29 36 Q44 36 44 48" fill="#fdf6ec"/><path d="M16 14 Q20 4 29 4 Q38 4 42 14 Q44 20 40 22 Q36 12 29 12 Q22 12 18 22 Q14 20 16 14Z" fill="#1a1a18"/></svg>
+      <div><h3 class="ar-name">Marinês</h3><span class="ar-tag">A Rainha do Xaxado</span><p class="ar-bio">Primeira grande cantora de forró. Voz poderosa e presença marcante no gênero.</p><p class="ar-cls">♫ "Pisa na Fulô" · "Saudade de Campina"</p></div>
+    </article>
+
+    <article class="ar">
+      <svg width="58" height="58" viewBox="0 0 58 58"><circle cx="29" cy="29" r="27" fill="#a77dc2" stroke="#1a1a18" stroke-width="2.5"/><circle cx="29" cy="22" r="9" fill="#fdf6ec"/><path d="M14 48 Q14 36 29 36 Q44 36 44 48" fill="#fdf6ec"/><path d="M18 14 Q22 4 29 4 Q36 4 40 14 Q42 20 38 22 Q34 10 29 10 Q24 10 20 22 Q16 20 18 14Z" fill="#1a1a18"/></svg>
+      <div><h3 class="ar-name">Alceu Valença</h3><span class="ar-tag">Forró, frevo e rock</span><p class="ar-bio">Une forró, frevo e rock. Energia pura nos palcos com uma voz inconfundível.</p><p class="ar-cls">♫ "Tropicana" · "La Belle de Jour"</p></div>
+    </article>
+
+    <article class="ar">
+      <svg width="58" height="58" viewBox="0 0 58 58"><circle cx="29" cy="29" r="27" fill="#e87461" stroke="#1a1a18" stroke-width="2.5"/><circle cx="29" cy="22" r="9" fill="#fdf6ec"/><path d="M14 48 Q14 36 29 36 Q44 36 44 48" fill="#fdf6ec"/><path d="M16 12 Q20 2 29 2 Q38 2 42 12" fill="#1a1a18"/><path d="M16 12 Q12 18 14 24" stroke="#1a1a18" stroke-width="1.5" fill="none"/><path d="M42 12 Q46 18 44 24" stroke="#1a1a18" stroke-width="1.5" fill="none"/></svg>
+      <div><h3 class="ar-name">Elba Ramalho</h3><span class="ar-tag">Voz potente do Nordeste</span><p class="ar-bio">Presença marcante. Interpretou clássicos do Nordeste com força e emoção.</p><p class="ar-cls">♫ "De Volta pro Aconchego" · "Banho de Cheiro"</p></div>
+    </article>
+
+    <article class="ar">
+      <svg width="58" height="58" viewBox="0 0 58 58"><circle cx="29" cy="29" r="27" fill="#f5e0a0" stroke="#1a1a18" stroke-width="2.5"/><circle cx="29" cy="22" r="9" fill="#fdf6ec"/><path d="M14 48 Q14 36 29 36 Q44 36 44 48" fill="#fdf6ec"/><path d="M22 16 Q25 10 29 10 Q33 10 36 16" fill="#1a1a18"/></svg>
+      <div><h3 class="ar-name">Falamansa</h3><span class="ar-tag">Forró Universitário</span><p class="ar-bio">Representante do forró universitário. Som leve, moderno e contagiante.</p><p class="ar-cls">♫ "Xote dos Milagres" · "Rindo à Toa"</p></div>
+    </article>
+  </div>
+  <span class="pn">05</span>
+</section>
+
+
+<!-- ══════════ PÁG 7 — ESTILOS ══════════ -->
+<section class="zp">
+  <div class="tape tape-tl"></div>
+  <span class="stag">Página 06</span>
+  <h2 class="stitle">Outros <span class="acc">Tipos</span> de Forró</h2>
+  <p class="ssub">Do pé de serra ao eletrônico, muitas faces 💃</p>
+
+  <div class="sc">
+    <div class="sc-head"><div class="sc-icon" style="background:#f0a05a;">🪗</div><h3 class="sc-name">Forró Pé de Serra</h3></div>
+    <p class="sc-text">O raiz, tradicional. Sanfona, zabumba e triângulo. Luiz Gonzaga, Dominguinhos. A essência pura do forró nordestino.</p>
+  </div>
+  <div class="sc">
+    <div class="sc-head"><div class="sc-icon" style="background:#f5e0a0;">🔥</div><h3 class="sc-name">Baião</h3></div>
+    <p class="sc-text">O ritmo que deu origem a tudo. Andamento mais rápido, consagrado por Gonzagão. É a raiz da raiz.</p>
+  </div>
+  <div class="sc">
+    <div class="sc-head"><div class="sc-icon" style="background:#e87461;">💕</div><h3 class="sc-name">Xote</h3></div>
+    <p class="sc-text">Mais lento e dançado mais juntinho. Ritmo romântico e cadenciado, ideal para dançar a dois.</p>
+  </div>
+  <div class="sc">
+    <div class="sc-head"><div class="sc-icon" style="background:#a77dc2;">👢</div><h3 class="sc-name">Xaxado</h3></div>
+    <p class="sc-text">Originalmente dançado só por homens. Ritmo marcado e forte, popularizado por Marinês.</p>
+  </div>
+  <div class="sc">
+    <div class="sc-head"><div class="sc-icon" style="background:#f0a05a;">🎓</div><h3 class="sc-name">Forró Universitário</h3></div>
+    <p class="sc-text">Surgiu nos anos 1990 em festas de repúblicas. Mais pop, com influências de outros gêneros. Falamansa, Rastapé.</p>
+  </div>
+  <div class="sc">
+    <div class="sc-head"><div class="sc-icon" style="background:#f5e0a0;">⚡</div><h3 class="sc-name">Forró Eletrônico</h3></div>
+    <p class="sc-text">Mistura sanfona com teclado, guitarra e batidas eletrônicas. Muito tocado em festas pelo Nordeste. Aviões do Forró, Calcinha Preta.</p>
+  </div>
+
+  <span class="pn">06</span>
+</section>
+
+
+<!-- ══════════ PÁG 8 — CONTRACAPA / OBRIGADO ══════════ -->
+<section class="zp backcover">
+  <div class="tape tape-tl"></div><div class="tape tape-tr"></div>
+
+  <!-- Emojis espalhados -->
+  <span class="bc-emoji" style="top:4%;left:3%;font-size:2.2rem;">🪗</span>
+  <span class="bc-emoji" style="top:7%;right:5%;font-size:1.8rem;">🔥</span>
+  <span class="bc-emoji" style="top:16%;left:6%;font-size:1.5rem;">🌵</span>
+  <span class="bc-emoji" style="top:14%;right:12%;font-size:2rem;">💃</span>
+  <span class="bc-emoji" style="top:28%;left:2%;font-size:1.6rem;">🎶</span>
+  <span class="bc-emoji" style="top:26%;right:3%;font-size:1.4rem;">🌽</span>
+  <span class="bc-emoji" style="top:45%;left:4%;font-size:1.8rem;">🎪</span>
+  <span class="bc-emoji" style="top:42%;right:4%;font-size:1.5rem;">⭐</span>
+  <span class="bc-emoji" style="top:60%;left:3%;font-size:1.3rem;">🌻</span>
+  <span class="bc-emoji" style="top:58%;right:6%;font-size:2rem;">🥁</span>
+  <span class="bc-emoji" style="top:72%;left:5%;font-size:1.7rem;">🎵</span>
+  <span class="bc-emoji" style="top:70%;right:4%;font-size:1.4rem;">🪗</span>
+  <span class="bc-emoji" style="top:82%;left:4%;font-size:1.6rem;">🔺</span>
+  <span class="bc-emoji" style="top:84%;right:7%;font-size:1.3rem;">🎤</span>
+  <span class="bc-emoji" style="top:92%;left:8%;font-size:1.5rem;">✦</span>
+  <span class="bc-emoji" style="top:90%;right:10%;font-size:1.8rem;">🎶</span>
+
+  <!-- Frases soltas -->
+  <span class="bc-frase" style="top:18%;left:12%;transform:rotate(-5deg);">"No forró, o corpo dança e a alma descansa."</span>
+  <span class="bc-frase" style="top:15%;right:10%;transform:rotate(3deg);">"É o Nordeste cantado em ritmo de festa."</span>
+  <span class="bc-frase" style="top:38%;right:8%;transform:rotate(-2deg);">"Enquanto houver sanfona, haverá forró."</span>
+  <span class="bc-frase" style="top:35%;left:10%;transform:rotate(4deg);">"No arrasta-pé, o sertão vira festa."</span>
+  <span class="bc-frase" style="top:88%;left:20%;transform:rotate(-3deg);max-width:250px;">"São João sem forró é só metade da alegria."</span>
+
+  <!-- Título central grande -->
+  <h2 class="bc-title">Obrigado!</h2>
+
+  <!-- Nomes em duas colunas -->
+  <div class="bc-names">
+    <span class="bc-name">Davi Mora</span>
+    <span class="bc-name">Maria Júlia Barcelos</span>
+    <span class="bc-name">Larissa Aires</span>
+    <span class="bc-name">Gabriel Guedes</span>
+    <span class="bc-name">Lana Guimarães</span>
+    <span class="bc-name">Davi Santana</span>
+    <span class="bc-name">Paulo Eduardo de Alencar</span>
+    <span class="bc-name">Sarah Cristina</span>
+    <span class="bc-name">Yasmin Victória</span>
+    <span class="bc-name">Isabela Lima</span>
+    <span class="bc-name">Ana Flavia</span>
+    <span class="bc-name">Isabela Aires</span>
+    <span class="bc-name">Gabriella</span>
+    <span class="bc-name">Thomas Kaphelliny</span>
+  </div>
+
+  <div class="bc-footer">
+    Professora: Roberta Aguiar &nbsp;·&nbsp; Turma: 3ª Série "D"
+  </div>
+
+  <span class="pn">08</span>
+</section>
+
+</body>
+</html>
